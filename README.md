@@ -1,7 +1,7 @@
 # Smoking Status Prediction               
     
 A machine learning project that predicts smoking status based on various health and demographic indicators using classification algorithms.
-
+ 
 ## 📋 Project Overview
 
 This project builds and optimizes machine learning models to predict whether an individual is a smoker or non-smoker based on health metrics and demographic data. The analysis includes data preprocessing, exploratory data analysis (EDA), model training, hyperparameter tuning, and performance evaluation.
